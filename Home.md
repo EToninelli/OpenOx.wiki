@@ -10,6 +10,7 @@ A design that makes heavy use of 3D printed parts, to enable makers to quickly a
 * x2 (two) servos, [LD-3015MG](https://www.amazon.co.uk/Hiwonder-LD-3015MG-Standard-Digital-Control/dp/B073F4TRSK), 15Kg or greater ([spec. sheet](http://www.modellbau-haeger.de/Harro%20Koebke/Baubericht/Lenkservo-2.pdf));
 * x1 (one) adult manual resuscitator PVC Ambu bag;
 * Access to a 3D-printer and PLA material (the printer used to test the parts was a [Prusa MK3s](https://shop.prusa3d.com/en/51-original-prusa-i3-mk3s));
+* [Set of 3D-printed parts;](https://github.com/EToninelli/OpenOx/tree/master/3D%20parts)
 * 1Kg of PLA/PETG material (less than 1Kg is required and other materials may also work. All parts were tested using PLA material);
 * x12 (twelve) M3 hex. bolts, 10mm length;
 * x12 (twelve) M3 washers;
