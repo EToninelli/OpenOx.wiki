@@ -7,7 +7,7 @@ A design that makes heavy use of 3D printed parts, to enable makers to quickly a
 3D-parts designed in Autodesk Fusion360 and were printed using a Prusa MK3s dD-printer. Everyone is welcome to join, for that your Autodesk Fusion360 email address is required. Ports to Openscad are welcome!
 
 ### Bill Of Materials
-* x2 (two) servos, [LD-3015MG](https://www.amazon.co.uk/Hiwonder-LD-3015MG-Standard-Digital-Control/dp/B073F4TRSK), 15Kg or greater ([spec. sheet](http://www.modellbau-haeger.de/Harro%20Koebke/Baubericht/Lenkservo-2.pdf));
+* x2 (two) servos, [LD-3015MG](https://www.amazon.co.uk/Hiwonder-LD-3015MG-Standard-Digital-Control/dp/B073F4TRSK) ([spec. sheet](http://www.modellbau-haeger.de/Harro%20Koebke/Baubericht/Lenkservo-2.pdf), 15Kg or [greater](https://www.amazon.co.uk/s?k=25kg+servo&i=toys&ref=nb_sb_noss_1));
 * x1 (one) adult manual resuscitator PVC Ambu bag;
 * Access to a 3D-printer and PLA material (the printer used to test the parts was a [Prusa MK3s](https://shop.prusa3d.com/en/51-original-prusa-i3-mk3s));
 * [Set of 3D-printed parts;](https://github.com/EToninelli/OpenOx/tree/master/3D%20parts)
